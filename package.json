@@ -16,9 +16,15 @@
   },
   "license": "UNLICENSED",
   "author": "rohan gudipaty",
-  "type": "nextjs",
-  "main": "index.js",
+  "main": "main.js",
   "scripts": {
+    "start": "electron .",
     "test": "adhd"
+  },
+  "devDependencies": {
+    "electron": "^40.1.0"
+  },
+  "dependencies": {
+    "active-win": "^8.2.1"
   }
 }
