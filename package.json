@@ -1,0 +1,24 @@
+{
+  "name": "procrastination",
+  "version": "1.0.0",
+  "description": "stop procrastinating",
+  "keywords": [
+    "procrastination",
+    "adhd",
+    "activity",
+    "productive",
+    "distractive",
+    "inactive"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "activity-tracker"
+  },
+  "license": "UNLICENSED",
+  "author": "rohan gudipaty",
+  "type": "nextjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "adhd"
+  }
+}
